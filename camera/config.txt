@@ -1,0 +1,39 @@
+[mqtt]
+host = 127.0.0.1
+port = 8082
+topic_incidents = Incidents
+topic_camera = Cameras
+log_filename = camera.log
+log_level = info
+read_timeout = 10
+dynamic_camera_user = usuarioCam;
+dynamic_camera_password = contraseñaCam;
+
+[camara]
+range.max_lat = -34.598367911086285
+range.max_lng = -58.39335532330045
+range.min_lat= -34.622788464200426
+range.min_lng  = -58.36839985041768
+lat_5 = -34.608613
+lng_5 = -58.381559
+lat_3 = -34.603149
+lng_3 = -58.370603
+lat_1 = -34.604388
+lng_1 = -58.392004
+lat_2 = -34.599054
+lng_2 = -58.381879
+lat_8 = -34.617643
+lng_8 = -58.380846
+lat_4 = -34.613708
+lng_4 = -58.391672
+lat_6 = -34.612306
+lng_6 = -58.369736
+lat_7 = -34.622142
+lng_7 = -58.391573
+lat_9 = -34.621296
+lng_9 = -58.368463
+range_variation = 800
+meters_per_degree = 111320.0
+time_per_sleep = 1
+number_of_default_cameras = 9
+path_string = src/images/

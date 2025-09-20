@@ -1,0 +1,9 @@
+camera1,contraseña1
+camera2,contraseña2
+camera3,contraseña3
+camera4,contraseña4
+camera5,contraseña5
+camera6,contraseña6
+camera7,contraseña7
+camera8,contraseña8
+camera9,contraseña9

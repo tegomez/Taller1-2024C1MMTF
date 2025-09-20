@@ -1,0 +1,10 @@
+[azure]
+key =
+analyze_url = computervision/imageanalysis:analyze
+features = caption,read
+model-version = latest
+language = en
+api-version = 2024-02-01
+endpoint = https://taller123.cognitiveservices.azure.com/
+keywords = accident,collision,crash,fire,explosion,theft,robbery,assault,fight,traffic,jam,congestion,emergency,disturbance,police,ambulance,smoke,weapon,vandalism,panic,riot,gun
+threshold = 0.3

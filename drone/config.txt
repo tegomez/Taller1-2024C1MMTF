@@ -1,0 +1,29 @@
+[mqtt]
+host = 127.0.0.1
+port = 8082
+topic_incidents = Incidents
+topic_drones = Drones
+number_of_drones=15
+log_filename = drone.log
+log_level = info
+
+[drone]
+base_lat = -34.605425
+base_lng = -58.381555
+battery_level = 100.0
+min_battery_level = 20.0
+battery_drain_rate = 1.0
+range.max_lat = -34.598367911086285
+range.max_lng = -58.36839985041768
+range.min_lat = -34.622788464200426
+range.min_lng = -58.39335532330045  
+speed = 100.0
+time_simulation_secs=1
+range_variation = 800
+meters_per_degree = 111320.0
+minimum_incident_solvers = 2
+time_simulation_iterations_for_solving = 1
+
+[timeouts]
+read_timeout_secs = 1
+

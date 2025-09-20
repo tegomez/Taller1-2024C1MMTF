@@ -1,0 +1,15 @@
+[package]
+name = "monitor"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4.38"
+gtk = "^0.15.0"
+webkit2gtk = "^0.18.0"
+mqtt-control-packet = { path = "../mqtt-control-packet" }
+mqtt-client = { path = "../mqtt-client" }
+drone = { path = "../drone" }
+camera = { path = "../camera" }
+rand = "0.9.0-alpha.1"
+common = { path = "../common" }

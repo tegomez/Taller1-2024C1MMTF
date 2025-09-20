@@ -1,0 +1,10 @@
+[mqtt]
+host = 127.0.0.1
+port = 8082
+topic_incidents = Incidents
+topic_camera = Cameras
+topic_drone = Drones
+username = server_manager
+password = server_manager_pass
+default_new_camera_status = PowerSaving
+disconnected_camera_status = Disconnected

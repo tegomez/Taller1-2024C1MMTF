@@ -1,0 +1,15 @@
+[server]
+host = 127.0.0.1
+port = 8082
+keep_alive = 60
+log_filename = server.log
+log_level = info
+topic_names = Incidents,Drones,Cameras
+read_timeout = 1
+
+[drone]
+max_distance = 100
+battery_duration = 3600
+
+[cameras]
+locations = loc1,loc2,loc3

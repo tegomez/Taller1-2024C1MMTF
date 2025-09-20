@@ -1,0 +1,162 @@
+<interface>
+  <object class="GtkWindow" id="window1">
+    <property name="title" translatable="yes">Sistema de Monitoreo de Incidentes</property>
+    <property name="default_width">1000</property>
+    <property name="default_height">800</property>
+    <child>
+      <object class="GtkBox" id="main_box">
+        <property name="orientation">vertical</property>
+        <child>
+          <object class="GtkBox" id="top_row">
+            <property name="orientation">horizontal</property>
+            <child>
+              <object class="GtkBox" id="map_container">
+                <property name="width_request">800</property>
+                <property name="height_request">600</property>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox" id="control_box">
+                <property name="orientation">vertical</property>
+                <child>
+                  <object class="GtkBox" id="control_panel">
+                    <property name="orientation">vertical</property>
+                    <child>
+                      <object class="GtkLabel" id="label_count">
+                        <property name="label" translatable="yes">Total de Incidentes Registrados: 0</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkBox" id="form_container">
+                    <property name="orientation">vertical</property>
+                    <child>
+                      <object class="GtkEntry" id="entry_lat">
+                        <property name="placeholder_text" translatable="yes">Latitud</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkEntry" id="entry_lng">
+                        <property name="placeholder_text" translatable="yes">Longitud</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkButton" id="button_add_incident">
+                        <property name="label" translatable="yes">Agregar Incidente</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkScrolledWindow" id="incident_panel">
+                    <property name="vexpand">True</property>
+                    <property name="hexpand">True</property>
+                    <child>
+                      <object class="GtkListBox" id="incident_listbox">
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkLabel" id="cameras_title">
+                    <property name="label" translatable="yes">Cámaras</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkBox" id="camera_abm_container">
+                    <property name="orientation">vertical</property>
+                    <child>
+                      <object class="GtkEntry" id="entry_camera_id">
+                        <property name="placeholder_text" translatable="yes">ID de Cámara</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkEntry" id="entry_camera_lat">
+                        <property name="placeholder_text" translatable="yes">Latitud de Cámara</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkEntry" id="entry_camera_lng">
+                        <property name="placeholder_text" translatable="yes">Longitud de Cámara</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkButton" id="button_add_camera">
+                        <property name="label" translatable="yes">Agregar/Modificar Cámara</property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkButton" id="button_delete_camera">
+                        <property name="label" translatable="yes">Eliminar Cámara</property>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkScrolledWindow" id="cameras_panel">
+                    <property name="vexpand">True</property>
+                    <property name="hexpand">True</property>
+                    <property name="hscrollbar_policy">GTK_POLICY_AUTOMATIC</property>
+                    <property name="vscrollbar_policy">GTK_POLICY_AUTOMATIC</property>
+                    <child>
+                      <object class="GtkListBox" id="cameras_listbox">
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox" id="bottom_row">
+            <property name="orientation">horizontal</property>
+            <child>
+              <object class="GtkBox" id="left_column">
+                <property name="orientation">vertical</property>
+                <child>
+                  <object class="GtkLabel" id="logs_title">
+                    <property name="label" translatable="yes">Logs</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkScrolledWindow" id="logs_panel">
+                    <property name="vexpand">True</property>
+                    <property name="hexpand">True</property>
+                    <child>
+                      <object class="GtkListBox" id="logs_listbox">
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox" id="right_column">
+                <property name="orientation">vertical</property>
+                <child>
+                  <object class="GtkLabel" id="drones_title">
+                    <property name="label" translatable="yes">Drones</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkScrolledWindow" id="drones_panel">
+                    <property name="vexpand">True</property>
+                    <property name="hexpand">True</property>
+                    <property name="hscrollbar_policy">GTK_POLICY_AUTOMATIC</property>
+                    <property name="vscrollbar_policy">GTK_POLICY_AUTOMATIC</property>
+                    <child>
+                      <object class="GtkListBox" id="drones_listbox">
+                      </object>
+                    </child>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
